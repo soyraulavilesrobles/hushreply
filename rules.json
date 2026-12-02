@@ -7,20 +7,21 @@
     ],
     "cooldownHours": 24
   },
+  "byAccount": {},
   "shared": [
     {
       "id": "checklist",
       "keyword": "\\b(checklist|lista)\\b",
-      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=checklist\n\nSi tienes dudas, escríbele a Vale por acá.",
       "match": "regex",
-      "publicReply": [
-        "Te la mandé por DM",
-        "Revisa tus mensajes, ahí está",
-        "Listo, te la mandé por interno",
-        "Mira tus mensajes (puede estar en Solicitudes)"
-      ],
       "platforms": [
         "instagram"
+      ],
+      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=checklist\n\nSi tienes dudas, escríbele a Vale por acá.",
+      "publicReply": [
+        "Te la mandé por DM 🛳️💌",
+        "Revisa tus mensajes, ahí está 🛳️💌",
+        "Listo, te la mandé por interno 🛳️💌",
+        "Mira tus mensajes (puede estar en Solicitudes) 🛳️💌"
       ],
       "cooldownHours": 24,
       "includeReplies": false
@@ -28,16 +29,16 @@
     {
       "id": "sueldo",
       "keyword": "\\b(sueldos?|plata)\\b",
-      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=sueldo\n\nSi tienes dudas, escríbele a Vale por acá.",
       "match": "regex",
-      "publicReply": [
-        "Te la mandé por DM",
-        "Revisa tus mensajes, ahí está",
-        "Listo, te la mandé por interno",
-        "Mira tus mensajes (puede estar en Solicitudes)"
-      ],
       "platforms": [
         "instagram"
+      ],
+      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=sueldo\n\nSi tienes dudas, escríbele a Vale por acá.",
+      "publicReply": [
+        "Te la mandé por DM 🛳️💌",
+        "Revisa tus mensajes, ahí está 🛳️💌",
+        "Listo, te la mandé por interno 🛳️💌",
+        "Mira tus mensajes (puede estar en Solicitudes) 🛳️💌"
       ],
       "cooldownHours": 24,
       "includeReplies": false
@@ -45,16 +46,16 @@
     {
       "id": "alerta",
       "keyword": "\\b(alerta|cuidado)\\b",
-      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=alerta\n\nSi tienes dudas, escríbele a Vale por acá.",
       "match": "regex",
-      "publicReply": [
-        "Te la mandé por DM",
-        "Revisa tus mensajes, ahí está",
-        "Listo, te la mandé por interno",
-        "Mira tus mensajes (puede estar en Solicitudes)"
-      ],
       "platforms": [
         "instagram"
+      ],
+      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=alerta\n\nSi tienes dudas, escríbele a Vale por acá.",
+      "publicReply": [
+        "Te la mandé por DM 🛳️💌",
+        "Revisa tus mensajes, ahí está 🛳️💌",
+        "Listo, te la mandé por interno 🛳️💌",
+        "Mira tus mensajes (puede estar en Solicitudes) 🛳️💌"
       ],
       "cooldownHours": 24,
       "includeReplies": false
@@ -62,16 +63,16 @@
     {
       "id": "postular",
       "keyword": "\\b(postular|postulaci[oó]n)\\b",
-      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=postular\n\nY si quieres el paso a paso completo para postular sin agencia, está en el ebook de Vale:\n\nhttps://somosnomo.cl/pago/?add-to-cart=86&utm_source=instagram&utm_medium=dm&utm_campaign=postular\n\nSi tienes dudas, escríbele a Vale por acá.",
       "match": "regex",
-      "publicReply": [
-        "Te la mandé por DM",
-        "Revisa tus mensajes, ahí está",
-        "Listo, te la mandé por interno",
-        "Mira tus mensajes (puede estar en Solicitudes)"
-      ],
       "platforms": [
         "instagram"
+      ],
+      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=postular\n\nY si quieres el paso a paso completo para postular sin agencia, está en el ebook de Vale:\n\nhttps://somosnomo.cl/pago/?add-to-cart=86&utm_source=instagram&utm_medium=dm&utm_campaign=postular\n\nSi tienes dudas, escríbele a Vale por acá.",
+      "publicReply": [
+        "Te la mandé por DM 🛳️💌",
+        "Revisa tus mensajes, ahí está 🛳️💌",
+        "Listo, te la mandé por interno 🛳️💌",
+        "Mira tus mensajes (puede estar en Solicitudes) 🛳️💌"
       ],
       "cooldownHours": 24,
       "includeReplies": false
@@ -79,16 +80,16 @@
     {
       "id": "ingles",
       "keyword": "\\bingl[eé]s\\b",
-      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=ingles\n\nSi tienes dudas, escríbele a Vale por acá.",
       "match": "regex",
-      "publicReply": [
-        "Te la mandé por DM",
-        "Revisa tus mensajes, ahí está",
-        "Listo, te la mandé por interno",
-        "Mira tus mensajes (puede estar en Solicitudes)"
-      ],
       "platforms": [
         "instagram"
+      ],
+      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá va la checklist de embarque, gratis:\n\nhttps://somosnomo.cl/checklist-de-embarque/?utm_source=instagram&utm_medium=dm&utm_campaign=ingles\n\nSi tienes dudas, escríbele a Vale por acá.",
+      "publicReply": [
+        "Te la mandé por DM 🛳️💌",
+        "Revisa tus mensajes, ahí está 🛳️💌",
+        "Listo, te la mandé por interno 🛳️💌",
+        "Mira tus mensajes (puede estar en Solicitudes) 🛳️💌"
       ],
       "cooldownHours": 24,
       "includeReplies": false
@@ -96,16 +97,16 @@
     {
       "id": "ebook",
       "keyword": "\\b(ebook|libro)\\b",
-      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá está el ebook de Vale, a $11.990:\n\nhttps://somosnomo.cl/pago/?add-to-cart=86&utm_source=instagram&utm_medium=dm&utm_campaign=ebook\n\nSi tienes dudas, escríbele a Vale por acá.",
       "match": "regex",
-      "publicReply": [
-        "Te la mandé por DM",
-        "Revisa tus mensajes, ahí está",
-        "Listo, te la mandé por interno",
-        "Mira tus mensajes (puede estar en Solicitudes)"
-      ],
       "platforms": [
         "instagram"
+      ],
+      "dm": "Hola {{name}}, soy el asistente automático de Vale. Acá está el ebook de Vale, a $11.990:\n\nhttps://somosnomo.cl/pago/?add-to-cart=86&utm_source=instagram&utm_medium=dm&utm_campaign=ebook\n\nSi tienes dudas, escríbele a Vale por acá.",
+      "publicReply": [
+        "Te la mandé por DM 🛳️💌",
+        "Revisa tus mensajes, ahí está 🛳️💌",
+        "Listo, te la mandé por interno 🛳️💌",
+        "Mira tus mensajes (puede estar en Solicitudes) 🛳️💌"
       ],
       "cooldownHours": 24,
       "includeReplies": false
